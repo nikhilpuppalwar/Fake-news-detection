@@ -360,15 +360,9 @@ Contributions are welcome! Here's how you can help:
 
 ---
 
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
 ## 👥 Authors
 
-- **Your Name** - Initial work
+- **Your Name** - Nikhil Puppalwar
 
 ---
 
@@ -385,19 +379,12 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions, feedback, or collaboration:
 
-- **Email**: your.email@example.com
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **LinkedIn**: [Your Name](https://linkedin.com/in/yourprofile)
+- **Email**: nikhilpuppalwar16@gmail.com
+- **GitHub**: https://github.com/nikhilpuppalwar
+- **LinkedIn**: https://www.linkedin.com/in/nikhil-puppalwar
 
 ---
 
-## 📚 References
-
-1. Pérez-Rosas, V., et al. (2018). "Automatic Detection of Fake News"
-2. Shu, K., et al. (2017). "Fake News Detection on Social Media"
-3. Zhou, X., & Zafarani, R. (2020). "A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities"
-
----
 
 <div align="center">
 
